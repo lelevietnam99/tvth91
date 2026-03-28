@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập Sửa Lỗi Câu - Tiếng Việt Thực Hành</title>
+    <style>
+        :root {
+            --primary: #2b579a;
+            --secondary: #27ae60;
+            --warning: #f39c12;
+            --danger: #c0392b;
+            --bg: #f0f4f8;
+            --card-bg: #ffffff;
+            --info: #8e44ad;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg); color: #333; line-height: 1.6; padding: 20px; }
+        .container { max-width: 950px; margin: 0 auto; }
+        h1 { text-align: center; color: var(--primary); text-transform: uppercase; border-bottom: 3px solid var(--danger); padding-bottom: 15px; background: var(--card-bg); padding-top: 20px; border-radius: 10px 10px 0 0; margin-bottom: 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .intro { text-align: center; background: var(--card-bg); padding: 0 20px 20px 20px; border-radius: 0 0 10px 10px; margin-bottom: 30px; font-style: italic; color: #7f8c8d; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        h2 { background: var(--primary); color: white; padding: 12px 20px; border-radius: 6px; margin-top: 30px; box-shadow: 0 4px 10px rgba(43, 87, 154, 0.2); }
+        
+        .q-card { background: var(--card-bg); margin-bottom: 20px; padding: 20px; border-radius: 8px; border-left: 5px solid var(--danger); box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: transform 0.2s; }
+        .q-card:hover { transform: translateX(5px); border-left-color: var(--primary); }
+        .q-text { font-weight: 500; font-size: 1.05em; margin-bottom: 15px; color: #2c3e50; line-height: 1.8; }
+        
+        .option { display: block; background: #f9fbfd; padding: 10px 15px; border: 1px dashed #bdc3c7; border-radius: 5px; margin-bottom: 8px; }
+        
+        details { background: #fdfbf7; border: 1px solid #e1e8ed; padding: 15px; border-radius: 6px; cursor: pointer; outline: none; margin-top: 15px;}
+        summary { font-weight: bold; color: var(--secondary); outline: none; display: flex; align-items: center; font-size: 1.05em;}
+        summary::-webkit-details-marker { display: none; } 
+        summary::before { content: '🔍 '; margin-right: 8px; }
+        .ans-content { margin-top: 15px; padding-top: 15px; border-top: 1px dashed #bdc3c7; font-size: 0.95em; color: #2f3542; }
+        
+        .correct-ans { color: var(--secondary); font-weight: bold; background: #e8f8f5; padding: 2px 6px; border-radius: 4px; border: 1px solid #a3e4d7; font-size: 1.1em;}
+        .explanation { display: block; margin-top: 10px; color: #444; background: #ecf0f1; padding: 10px; border-radius: 4px; border-left: 3px solid #3498db;}
+        .wrong-highlight { color: var(--danger); font-weight: bold; text-decoration: line-through; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Luyện Tập Tiếng Việt Thực Hành</h1>
+    <div class="intro">PHẦN 4: BÀI TẬP SỬA LỖI CÂU - BÀI 1<br>Phân biệt câu đúng/sai ngữ pháp và logic</div>
+
+    <h2>Phân tích cấu trúc Chủ - Vị</h2>
+
+    <div class="q-card">
+        <div class="q-text">
+            <strong>Câu 1: Chọn câu đúng:</strong>
+            <span class="option">1a. Em tôi nó là một đứa trẻ thông minh.</span>
+            <span class="option">1b. Em tôi là một đứa trẻ thông minh.</span>
+        </div>
+        <details>
+            <summary>Xem Đáp Án</summary>
+            <div class="ans-content">
+                Đáp án đúng: <span class="correct-ans">1b</span>
+                <div class="explanation">
+                    <strong>Giải thích:</strong> Câu 1a mắc lỗi <strong>thừa đại từ</strong> (nó). "Em tôi" đã là một Chủ ngữ hoàn chỉnh, việc chêm thêm từ "nó" phía sau mang đậm tính chất khẩu ngữ (văn nói) lủng củng, không phù hợp với ngữ pháp chuẩn của văn viết.
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <div class="q-card">
+        <div class="q-text">
+            <strong>Câu 2: Chọn câu đúng:</strong>
+            <span class="option">2a. Trong toàn bộ tác phẩm Truyện Kiều, ông đã mô tả sâu sắc xã hội phong kiến thối nát.</span>
+            <span class="option">2b. Trong toàn bộ tác phẩm Truyện Kiều của ông đã mô tả sâu sắc xã hội phong kiến thối nát.</span>
+        </div>
+        <details>
+            <summary>Xem Đáp Án</summary>
+            <div class="ans-content">
+                Đáp án đúng: <span class="correct-ans">2a</span>
+                <div class="explanation">
+                    <strong>Giải thích:</strong> Câu 2b là một câu <strong>thiếu Chủ ngữ</strong> trầm trọng. Cụm "Trong toàn bộ tác phẩm Truyện Kiều của ông" chỉ là một Trạng ngữ chỉ nơi chốn/phạm vi. Động từ "đã mô tả" bị bỏ lơ lửng, không có chủ thể thực hiện hành động. Câu 2a tách bạch rõ ràng: Trạng ngữ (Trong...) + Chủ ngữ (ông) + Vị ngữ (đã mô tả...).
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <div class="q-card">
+        <div class="q-text">
+            <strong>Câu 3: Chọn câu đúng:</strong>
+            <span class="option">3a. Chú chổi nhanh nhẹn, truy lùng và bắt sống những lão rác bẩn thỉu mang đầy vi trùng, bọn này bị hốt vào sọt rác.</span>
+            <span class="option">3b. Chú chổi nhanh nhẹn, truy lùng và bắt sống những lão rác bẩn thỉu mang đầy vi trùng bị hốt vào sọt rác.</span>
+        </div>
+        <details>
+            <summary>Xem Đáp Án</summary>
+            <div class="ans-content">
+                Đáp án đúng: <span class="correct-ans">3a</span>
+                <div class="explanation">
+                    <strong>Giải thích:</strong> Câu 3b mắc lỗi <strong>mơ hồ về logic</strong>. Cách viết nối liền không tách vế khiến người đọc dễ hiểu nhầm là "vi trùng bị hốt vào sọt rác" (thay vì rác bị hốt). Câu 3a tách bạch bằng dấu phẩy và thêm đại từ "bọn này" (chỉ những lão rác) để tạo thành một vế câu ghép rõ ràng, logic.
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <div class="q-card">
+        <div class="q-text">
+            <strong>Câu 4: Chọn câu đúng:</strong>
+            <span class="option">4a. Những người chưa sửa đổi được thân mình, nhà mình.</span>
+            <span class="option">4b. Những người chưa sửa đổi được thân mình, nhà mình thì khó sửa đổi được xã hội.</span>
+        </div>
+        <details>
+            <summary>Xem Đáp Án</summary>
+            <div class="ans-content">
+                Đáp án đúng: <span class="correct-ans">4b</span>
+                <div class="explanation">
+                    <strong>Giải thích:</strong> Câu 4a <strong>thiếu Vị ngữ</strong>, nó mới chỉ là một Cụm danh từ mở rộng (Người + [mà] chưa sửa đổi...). Câu 4b là một câu hoàn chỉnh có cấu trúc cặp quan hệ từ ẩn (Nếu... thì...).
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <h2>Phân tích cấu trúc Phụ chú & Dấu câu</h2>
+
+    <div class="q-card">
+        <div class="q-text">
+            <strong>Câu 5: Chọn câu đúng (tối ưu hơn):</strong>
+            <span class="option">5a. Chú Hiếu là một thương binh thời kháng chiến chống Pháp và chú là bạn thân của gia đình tôi.</span>
+            <span class="option">5b. Chú Hiếu, một thương binh thời kháng chiến chống Pháp, là bạn thân của gia đình tôi.</span>
+        </div>
+        <details>
+            <summary>Xem Đáp Án</summary>
+            <div class="ans-content">
+                Đáp án đúng: <span class="correct-ans">5b</span>
+                <div class="explanation">
+                    <strong>Giải thích:</strong> Mặc dù 5a không hẳn sai ngữ pháp (nó là câu ghép đẳng lập), nhưng nó mắc lỗi <strong>lặp từ, dàn trải, lủng củng</strong> (lặp từ "chú là"). Câu 5b khéo léo biến vế đầu thành một <strong>Chú thích ngữ</strong> (đặt giữa 2 dấu phẩy), giúp câu văn gọn gàng, súc tích và chuyên nghiệp hơn rất nhiều.
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <div class="q-card">
+        <div class="q-text">
+            <strong>Câu 6: Chọn câu đúng:</strong>
+            <span class="option">6a. Thầy giáo hỏi những học sinh cuối lớp có nghe rõ lời giảng bài của thầy không.</span>
+            <span class="option">6b. Thầy giáo hỏi những học sinh cuối lớp có nghe rõ lời giảng bài của thầy không?</span>
+        </div>
+        <details>
+            <summary>Xem Đáp Án</summary>
+            <div class="ans-content">
+                Đáp án đúng: <span class="correct-ans">6a</span>
+                <div class="explanation">
+                    <strong>Giải thích:</strong> Đây là <strong>Câu tường thuật</strong> (kể lại việc thầy giáo hỏi), KHÔNG PHẢI là câu trực tiếp đặt câu hỏi cho người đang đối thoại. Do đó, mục đích giao tiếp của câu này là "để kể", nên cuối câu bắt buộc phải dùng <strong>dấu chấm (.)</strong> chứ không được dùng dấu chấm hỏi (?).
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <div class="q-card">
+        <div class="q-text">
+            <strong>Câu 7: Chọn câu đúng:</strong>
+            <span class="option">7a. Một chiến sĩ trẻ như vậy mà trận đầu đã hi sinh thì thật là đau xót.</span>
+            <span class="option">7b. Với một chiến sĩ trẻ như vậy mà trận đầu đã hi sinh thì thật là đau xót.</span>
+        </div>
+        <details>
+            <summary>Xem Đáp Án</summary>
+            <div class="ans-content">
+                Đáp án đúng: <span class="correct-ans">7a</span>
+                <div class="explanation">
+                    <strong>Giải thích:</strong> Việc lạm dụng giới từ <span class="wrong-highlight">"Với"</span> ở câu 7b đã vô tình biến toàn bộ vế đầu thành một Trạng ngữ. Hậu quả là vế sau "thì thật là đau xót" bị rơi vào trạng thái lửng lơ, không có chủ ngữ (Ai đau xót? Điều gì đau xót?). Câu 7a lấy cụm "Một chiến sĩ... hi sinh" làm chủ thể cho sự đánh giá "thật là đau xót".
+                </div>
+            </div>
+        </details>
+    </div>
+
+</div>
+
+</body>
+</html>
